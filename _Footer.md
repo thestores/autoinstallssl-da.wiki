@@ -1,0 +1,1 @@
+AutoInstall SSL for DirectAdmin - documentation for version 4.0.x. [Quick Start](Quick-Start) | [Updating from 2.0](Updating-from-2.0) | [Troubleshooting](Troubleshooting) | [Releases](https://github.com/thestores/autoinstallssl-da/releases)
