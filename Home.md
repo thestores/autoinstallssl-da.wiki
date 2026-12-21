@@ -15,7 +15,7 @@ AutoInstall SSL is a DirectAdmin plugin for hosting providers who sell SSL certi
 
 You sell a certificate, and your customer gets a **token**. In DirectAdmin the customer pastes the token and picks the website. The plugin does the rest: it creates the private key on your server, places the order, proves the domain to the certificate authority, installs the certificate and replaces it before it ends. Nobody copies a CSR, a key or a certificate by hand.
 
-**Version:** 4.1.0 (21 December 2026), the next version after AutoInstall SSL 2.0 ([Updating from 2.0](Updating-from-2.0)).<br>
+**Version:** 4.1.2 (21 December 2026), the next version after AutoInstall SSL 2.0 ([Updating from 2.0](Updating-from-2.0)).<br>
 **Requires:** DirectAdmin 1.712 or later ([Requirements](Requirements)).<br>
 **Download:** [latest release](https://github.com/thestores/autoinstallssl-da/releases/latest) ([direct link to the package](https://github.com/thestores/autoinstallssl-da/releases/latest/download/autoinstallssl.tar.gz)) · [Installation](Installation)
 
@@ -42,7 +42,7 @@ You sell a certificate, and your customer gets a **token**. In DirectAdmin the c
 
 - **One token, no technical steps.** The token is saved once; nothing has to be pasted again. See [Adding a Certificate](Adding-a-Certificate).
 - **Validation done for them.** A validation file or DNS record is put in place by itself; an approval e-mail is the other way. See [Domain Validation](Domain-Validation).
-- **No open browser needed.** A background job runs every ten minutes and carries every order on. See [How It Works](How-It-Works).
+- **No open browser needed.** A background job runs every five minutes and carries every order on. See [How It Works](How-It-Works).
 - **Clear status.** Every certificate shows what it covers, when it ends and what, if anything, needs attention. See [The Certificate Page](The-Certificate-Page).
 - **ACME subscriptions.** A customer connects an ACME subscription once, and DirectAdmin gets and renews the certificates. See [ACME Subscriptions](ACME-Subscriptions).
 

@@ -14,7 +14,7 @@ This page is for a server that does not have the plugin yet. A server with AutoI
 ## What the install does
 
 - Puts the plugin in `/usr/local/directadmin/plugins/autoinstallssl`.
-- Adds the background job `/etc/cron.d/autoinstallssl`: a run every ten minutes, a daily look at whether the websites still exist, and a daily look for a new version.
+- Adds the background job `/etc/cron.d/autoinstallssl`: a run every five minutes, a daily look at whether the websites still exist, and a daily look for a new version.
 - Adds the sudo rule `/etc/sudoers.d/autoinstallssl` for TheSSLStore tokens (checked with `visudo` first). See [TheSSLStore API Credentials](TheSSLStore-API-Credentials).
 - Creates the plugin's data folder for your settings, owned by root.
 - Adds **AutoInstall SSL** under **Extra Features** at user, reseller and administrator level.

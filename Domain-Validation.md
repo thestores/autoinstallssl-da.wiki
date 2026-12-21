@@ -19,7 +19,7 @@ Some orders are confirmed with an approval e-mail from the certificate authority
 - A **domain pointer that redirects** has no website of its own, so it is proven with a DNS record.
 - The **server's host name** is proven with a file in the server's default website.
 
-The certificate authorities differ: one asks for a CNAME record, another for a TXT record. The plugin adds whichever record the order needs.
+The certificate authorities differ: one asks for a CNAME record, another for a TXT record. The plugin adds whichever record the order needs. It never writes a CNAME record on a website's own name, nor a TXT record that reads as a mail policy (SPF, DMARC, DKIM); a validation file is always a short `.txt` file.
 
 ## DNS hosted elsewhere
 

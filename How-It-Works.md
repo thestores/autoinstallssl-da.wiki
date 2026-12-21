@@ -26,7 +26,7 @@ The customer pastes the token into AutoInstall SSL once. The plugin saves it in 
 
 ## The background job
 
-The install adds a job that runs **every ten minutes**. For each customer with certificates it checks waiting orders, installs issued certificates, replaces and renews them, and sends alerts. The customer does not need to keep a page open, and a closed browser never stops an order.
+The install adds a job that runs **every five minutes**. For each customer with certificates it checks waiting orders, installs issued certificates, replaces and renews them, and sends alerts. The customer does not need to keep a page open, and a closed browser never stops an order.
 
 Issued certificates are quiet: their order is read once a day. Orders in progress are read at every run.
 

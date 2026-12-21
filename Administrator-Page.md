@@ -20,7 +20,7 @@ The numbers at the top count:
 | End within 30 days | The order behind the certificate ends soon. |
 | Orders to renew | Orders that ended or are about to: the customer needs a new token. |
 
-**Order last read** is the last time the order was read from the certificate service. Issued certificates are read once a day; the background job itself runs every ten minutes.
+**Order last read** is the last time the order was read from the certificate service. Issued certificates are read once a day; the background job itself runs every five minutes.
 
 ## Buttons
 
@@ -28,7 +28,7 @@ The numbers at the top count:
 - **Log** shows what the background runs did lately.
 - **Settings**: see [Settings](Settings).
 - **Updates**: see [Updates](Updates).
-- **Check all customers now** starts a background run at once instead of waiting up to ten minutes.
+- **Check all customers now** starts a background run at once instead of waiting up to five minutes.
 
 ## Notices
 

@@ -19,5 +19,5 @@
 | **EAB** | External Account Binding: the key ID and HMAC key that tie an ACME account to a subscription. |
 | **Partner Code, API key** | The API credentials of a TheSSLStore reseller account. The server needs them for TheSSLStore tokens. |
 | **Test mode** | Tokens are checked against the test environment. Certificates issued there are not trusted by browsers. |
-| **Background job** | The plugin's scheduled task. It runs every ten minutes and carries orders on. |
+| **Background job** | The plugin's scheduled task. It runs every five minutes and carries orders on. |
 | **Skip list** | DirectAdmin's list of websites its own automatic certificates (Let's Encrypt) leave alone. The plugin puts its websites there. |

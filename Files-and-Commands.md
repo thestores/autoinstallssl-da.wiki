@@ -7,8 +7,8 @@ For administrators who want to know what is where.
 | Path | What |
 |---|---|
 | `/usr/local/directadmin/plugins/autoinstallssl/` | The plugin. |
-| `.../autoinstallssl/data/` | Root's data: settings, logo, overview, log, API credentials. |
-| `/etc/cron.d/autoinstallssl` | The background job: every ten minutes, a daily look at the websites, a daily look for a new version. |
+| `.../autoinstallssl/data/` | Root's data: settings, logo, overview, log, API credentials, and the queue of DirectAdmin's events (`queue.json`). |
+| `/etc/cron.d/autoinstallssl` | The background job: every five minutes, a daily look at the websites, a daily look for a new version. |
 | `/etc/sudoers.d/autoinstallssl` | The rule for the TheSSLStore relay. |
 | `/var/lib/autoinstallssl-update/` | The previous version, kept to go back to. Root only. |
 
@@ -35,6 +35,10 @@ DirectAdmin user backups include the home folder, so the certificate list and ke
 Start a background run now (the same as **Check all customers now**):
 
     /usr/local/bin/php -n /usr/local/directadmin/plugins/autoinstallssl/bin/scheduler.php
+
+Queue a run for one user, the way DirectAdmin's events do (runs within seconds; a run already working is not disturbed):
+
+    /usr/local/bin/php -n /usr/local/directadmin/plugins/autoinstallssl/bin/event.php run USERNAME
 
 Updates:
 

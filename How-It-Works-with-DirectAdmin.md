@@ -31,11 +31,11 @@ The plugin places a validation file on the website. If the website can't serve o
 
 ## Handing a website back
 
-When a certificate is no longer needed (the order ended, the certificate was removed, or a renewal went to other websites), the plugin takes the website off the skip list and asks DirectAdmin for its own certificate again. It does this only while the plugin's certificate is still the one in place.
+When a certificate is no longer needed (the order ended, the certificate was removed, or a renewal went to other websites), the plugin takes the website off the skip list and asks DirectAdmin for its own certificate again. It does this only while the plugin's certificate is still the one in place, and never while DirectAdmin did not list all of the user's websites at that moment.
 
 ## When someone else installs a certificate
 
-DirectAdmin reports every saved certificate (from 1.712). The plugin then compares it with its own at the next run. A certificate that replaced the plugin's while the order is live is put back within minutes. The customer can choose to keep the other one instead.
+DirectAdmin reports every saved certificate (from 1.712). The plugin queues the event and compares the certificate with its own a minute later. Many events at once (DirectAdmin renewing many certificates at night) give one run per user, never one run per event, and DirectAdmin's own action never waits for the plugin. A certificate that replaced the plugin's while the order is live is put back within minutes. The customer can choose to keep the other one instead.
 
 ## Removed users, domains and pointers
 

@@ -16,7 +16,7 @@ The plugin updates itself. It looks for a new version once a day, at a time of i
 
 ## If an update goes wrong
 
-The installed version is kept as a copy (`/var/lib/autoinstallssl-update/`, root only) before the new files are put in place. The new version must start and report its version. If it does not, the kept copy is put back by itself, and that version is not installed automatically again.
+The installed version is kept as a copy (`/var/lib/autoinstallssl-update/`, root only) before the new files are put in place (without the plugin's settings and API credentials, which stay where they are). An update waits until a running background run has ended. The new version must start and report its version. If it does not, the kept copy is put back by itself, and that version is not installed automatically again.
 
 **Go back to version X** on the Updates page does the same by hand, one step back only.
 
