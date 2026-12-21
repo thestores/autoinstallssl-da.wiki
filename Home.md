@@ -20,7 +20,7 @@ You sell a certificate, and your customer gets a **token**. In DirectAdmin the c
 **Download:** [latest release](https://github.com/thestores/autoinstallssl-da/releases/latest) ([direct link to the package](https://github.com/thestores/autoinstallssl-da/releases/latest/download/autoinstallssl.tar.gz)) · [Installation](Installation)
 
 ![The customer's certificate list](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-certificates.jpg)
-*The customer's page: what needs attention first, then every certificate with its state.*
+*The customer's page in DirectAdmin: every certificate with its state and expiry date.*
 
 ## Key benefits
 

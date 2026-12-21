@@ -1,6 +1,6 @@
 # Certificate Statuses
 
-![The certificate list](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-certificates.jpg)
+![The certificate list](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-certificates-statuses.jpg)
 
 | Status | Meaning | What to do |
 |---|---|---|

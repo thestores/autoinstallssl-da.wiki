@@ -1,7 +1,7 @@
 # FAQ
 
 ![The customer's certificate list](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-certificates.jpg)
-*The customer's page: what needs attention first, then every certificate with its state.*
+*The customer's page in DirectAdmin: every certificate with its state and expiry date.*
 
 ## General
 
