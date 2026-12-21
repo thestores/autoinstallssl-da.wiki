@@ -9,6 +9,7 @@ Click a certificate on the list to open its page.
 - **Covered names:** every name on the certificate.
 - **Details:** issue and expiry dates, when it is replaced automatically, the website it is installed on, the order's period and end date, and the order reference.
 - A notice at the top when something needs you, with what to do.
+- **Not in this certificate:** shown when a name that was ordered is missing from the installed certificate, with what to do (since 4.1.0).
 
 ## Download
 

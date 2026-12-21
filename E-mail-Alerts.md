@@ -15,6 +15,8 @@ The plugin writes to the customer when something needs attention. Each alert is 
 
 The same points show in the **Needs your attention** box on the certificate list.
 
+Since 4.1.0 one more e-mail is sent, once, when an order is cancelled before its certificate was installed: no certificate will come from that order, and nothing was changed on the website.
+
 ## For the customer
 
 - Alerts go to your DirectAdmin contact address.

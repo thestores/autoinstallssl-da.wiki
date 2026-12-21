@@ -6,7 +6,7 @@ A customer buys a certificate, gets a **token**, and pastes it into **AutoInstal
 
 The plugin works with certificate tokens of **TheSSLStore** and **GoGetSSL**.
 
-**Latest version:** 4.0.1 (20 December 2026). Download `autoinstallssl.tar.gz` from the [releases on GitHub](https://github.com/thestores/autoinstallssl-da/releases) ([direct link to the newest package](https://github.com/thestores/autoinstallssl-da/releases/latest/download/autoinstallssl.tar.gz)).
+**Latest version:** 4.1.0 (21 December 2026). Download `autoinstallssl.tar.gz` from the [releases on GitHub](https://github.com/thestores/autoinstallssl-da/releases) ([direct link to the newest package](https://github.com/thestores/autoinstallssl-da/releases/latest/download/autoinstallssl.tar.gz)).
 **Requires:** DirectAdmin 1.712 or later ([Requirements](Requirements)).
 
 ![The customer's certificate list](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-certificates.jpg)
