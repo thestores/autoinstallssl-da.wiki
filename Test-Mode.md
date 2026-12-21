@@ -1,5 +1,8 @@
 # Test Mode
 
+![Settings](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/admin-settings.jpg)
+*Test mode is switched on in the administrator's Settings.*
+
 With **Test mode** on (Settings), tokens are checked against the test environment of the certificate service instead of the live one.
 
 ## When to use it

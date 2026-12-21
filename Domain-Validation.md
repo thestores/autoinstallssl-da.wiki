@@ -27,6 +27,9 @@ If your domain's DNS is not on this server, the plugin cannot add the record. Th
 
 ## When validation waits
 
+![Validation in progress](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-in-progress.jpg)
+*While validation waits, the certificate page shows the proof in use.*
+
 - The certificate authority usually checks within minutes.
 - The plugin does not ask it again right after placing a proof. It asks once after a few minutes and then at most once an hour, because asking too often gets an order blocked for a while.
 - **Check again** on the certificate page asks now.

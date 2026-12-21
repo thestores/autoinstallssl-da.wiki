@@ -36,6 +36,9 @@ The keys 2.0 left in the customers' home folders stay, so its unfinished orders 
 1. Open **Extra Features → AutoInstall SSL** at administrator level.
 2. Enter your TheSSLStore Partner Code and API key in Settings. Version 2.0 worked with the token alone; TheSSLStore tokens now need the reseller's API credentials on the server. See [TheSSLStore API Credentials](TheSSLStore-API-Credentials).
 3. Move the orders 2.0 had not finished: [Moving Orders from 2.0](Moving-Orders-from-2.0).
+
+   ![Orders of AutoInstall SSL 2.0](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/admin-move.jpg)
+   *The orders AutoInstall SSL 2.0 left, ready to be moved from the administrator page.*
 4. Tell your customers that certificates 2.0 already installed need their token added once (see below).
 
 ## What happens to existing certificates

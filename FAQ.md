@@ -1,5 +1,8 @@
 # FAQ
 
+![The customer's certificate list](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-certificates.jpg)
+*The customer's page: what needs attention first, then every certificate with its state.*
+
 ## General
 
 **What does the customer need?**

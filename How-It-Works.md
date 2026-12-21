@@ -21,6 +21,9 @@ The customer pastes the token into AutoInstall SSL once. The plugin saves it in 
 6. **Install.** When the certificate is issued, the plugin installs it on the website through DirectAdmin's own TLS settings.
 7. **Keep.** The plugin replaces the certificate before it expires for as long as the order runs, and tells the customer when the order itself ends.
 
+![An order in progress](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-in-progress.jpg)
+*An order in progress: the page says which step it is at and what, if anything, the customer has to do.*
+
 ## The background job
 
 The install adds a job that runs **every ten minutes**. For each customer with certificates it checks waiting orders, installs issued certificates, replaces and renews them, and sends alerts. The customer does not need to keep a page open, and a closed browser never stops an order.

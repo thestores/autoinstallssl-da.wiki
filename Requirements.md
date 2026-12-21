@@ -25,3 +25,6 @@ Please update DirectAdmin before you rely on the plugin on such a server.
 - A domain, subdomain or domain pointer in the DirectAdmin account.
 - A certificate token.
 - For automatic validation: the domain's website or its DNS on this server. With DNS hosted elsewhere, the customer adds one DNS record by hand. See [Domain Validation](Domain-Validation).
+
+![The customer page in dark mode](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-dark.jpg)
+*The pages follow DirectAdmin's Evolution skin, in light and in dark mode.*

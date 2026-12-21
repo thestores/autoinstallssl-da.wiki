@@ -28,9 +28,15 @@ Open **Extra Features → AutoInstall SSL** at administrator level, then **Setti
 2. Open **Extra Features → AutoInstall SSL** and click **+ Add certificate**.
 3. Paste a token, click **Check token**, pick the domain and click **Issue certificate**.
 
+   ![Paste your token](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/user-add-token.jpg)
+   *The token is pasted once; the plugin keeps it for the life of the order.*
+
 The certificate is usually installed within a few minutes. The list shows **In progress**, then **Active**. See [Adding a Certificate](Adding-a-Certificate).
 
 ## 5. Look at the overview
+
+![Administrator overview](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-da/images/admin-overview.jpg)
+*The administrator overview: every account's certificates in one place.*
 
 Back at administrator level, the overview lists the certificate with its customer, status and expiry date. See [Administrator Page](Administrator-Page).
 
