@@ -67,4 +67,4 @@ Version 4 is the next version of AutoInstall SSL 2.0 for DirectAdmin: the same n
 
 - Check [Troubleshooting](Troubleshooting) first.
 - Customers use the support link at the bottom of their page (you set it in [Settings](Settings)).
-- Hosting providers contact the seller of their reseller account: TheSSLStore or GoGetSSL support.
+- Hosting providers write to apisupport@thesslstore.com, for TheSSLStore and GoGetSSL partners alike.

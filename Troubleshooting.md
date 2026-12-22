@@ -61,4 +61,4 @@ Have these ready:
 - the **Code** from the customer's Activity list, if there is one;
 - what the page said, word for word.
 
-Customers use the support link at the bottom of their page. Hosting providers contact TheSSLStore or GoGetSSL support.
+Customers use the support link at the bottom of their page. Hosting providers write to apisupport@thesslstore.com, for TheSSLStore and GoGetSSL partners alike.

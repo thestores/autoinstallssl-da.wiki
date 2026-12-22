@@ -43,4 +43,4 @@ An order number found in a customer's home folder could name someone else's orde
 
 ## Reporting a problem
 
-Please report a security problem to TheSSLStore or GoGetSSL support directly, not in a public issue.
+Please report a security problem to apisupport@thesslstore.com (TheSSLStore and GoGetSSL partners alike), not in a public issue.
