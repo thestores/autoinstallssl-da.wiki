@@ -15,7 +15,7 @@ AutoInstall SSL is a DirectAdmin plugin for hosting providers who sell SSL certi
 
 You sell a certificate, and your customer gets a **token**. In DirectAdmin the customer pastes the token and picks the website. The plugin does the rest: it creates the private key on your server, places the order, proves the domain to the certificate authority, installs the certificate and replaces it before it ends. Nobody copies a CSR, a key or a certificate by hand.
 
-**Version:** 4.1.3 (21 December 2026), the next version after AutoInstall SSL 2.0 ([Updating from 2.0](Updating-from-2.0)).<br>
+**Version:** 4.1.4 (22 December 2026), the next version after AutoInstall SSL 2.0 ([Updating from 2.0](Updating-from-2.0)).<br>
 **Requires:** DirectAdmin 1.712 or later ([Requirements](Requirements)).<br>
 **Download:** [latest release](https://github.com/thestores/autoinstallssl-da/releases/latest) ([direct link to the package](https://github.com/thestores/autoinstallssl-da/releases/latest/download/autoinstallssl.tar.gz)) · [Installation](Installation)
 
