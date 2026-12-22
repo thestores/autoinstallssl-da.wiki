@@ -2,6 +2,24 @@
 
 Version 4 continues AutoInstall SSL 2.0 for DirectAdmin. Packages: [releases on GitHub](https://github.com/thestores/autoinstallssl-da/releases).
 
+## 4.2.1 (2026-12-22)
+
+- Security (found by the code scan of 4.1.3; in 4.1.3 and 4.1.4): the ACME subscription form could also be sent to
+  the plugin's download address, where the list of accepted ACME servers was not applied, so a logged-in customer
+  could make the server call an https address of their choice. Every page now goes through the same check; an
+  address outside the list is refused before anything is called. Update servers that run 4.1.3 or 4.1.4.
+- Hardening: the pages the download address shows itself load no pictures from other sites and take no base
+  address.
+- Includes 4.2.0, which was never published.
+
+## 4.2.0 (2026-12-22, never published; part of 4.2.1)
+
+- New: a form is never sent twice by reloading the page or going back. After a form (send the approval e-mail
+  again, change the validation method, replace or renew a certificate, save settings, start a run, move orders,
+  update) the browser is taken to the result by an ordinary page view, so a reload just shows the page again
+  instead of asking to send the form once more. This holds for the customer's pages and the administrator's page.
+- The result of a download that cannot be made is now shown inside DirectAdmin's own page, like every other page.
+
 ## 4.1.4 (2026-12-22)
 
 - Fixed: moving orders from AutoInstall SSL 2.0: a move that hangs is now really stopped at its time limit; before,
